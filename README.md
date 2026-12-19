@@ -4,7 +4,7 @@
 
 Модуль работает со штатной темой OpenCart (Bootstrap 5) и с темой AI Simple. Разметка использует собственные классы `ocn-tree*` и `ocn-menu*` и не зависит от классов других тем. AI Simple оформляет меню своими стилями и скриптом.
 
-Номер версии и совместимость — по [правилам OCN](../VERSIONING.md).
+Номер версии и совместимость — по [правилам OCN](https://github.com/ruOpenCart/opencart/blob/4.x.x.x-ru/ocn/VERSIONING.md).
 
 ## Требования
 
@@ -104,7 +104,7 @@
 
 Каталог пакета: `ocn_menu_builder.ocmod`. Будущий репозиторий: `ruOpenCart/ocn-menu-builder`.
 
-Общий код OCN (версия и совместимость, обновление, история и резервные копии, панель предпросмотра, меню «OCN») встроен копией из [ocn-kit](../kit/README.md): файлы `*/kit/*` и `system/library/kit/kit.json`. Не правьте их в пакете. Измените ocn-kit и встройте заново:
+Общий код OCN (версия и совместимость, обновление, история и резервные копии, панель предпросмотра, меню «OCN») встроен копией из [ocn-kit](https://github.com/ruOpenCart/ocn-kit): файлы `*/kit/*` и `system/library/kit/kit.json`. Не правьте их в пакете. Измените ocn-kit и встройте заново:
 
 ```text
 php ocn/kit/embed.php ocn/menu_builder/ocn_menu_builder.ocmod --live upload/extension/ocn_menu_builder
