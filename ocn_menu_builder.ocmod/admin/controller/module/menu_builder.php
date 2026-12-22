@@ -157,6 +157,7 @@ class MenuBuilder extends \Opencart\System\Engine\Controller {
 			$data['menu_builder_names'] = json_encode($names, JSON_UNESCAPED_UNICODE);
 			$data['menu_builder_thumbs'] = json_encode($thumbs);
 		}
+		$data['ocn_notice'] = (require DIR_EXTENSION . 'ocn_menu_builder/system/library/kit/notice.php')((string)$this->config->get('config_language_admin'));
 		$data['header'] = $this->load->controller('common/header');
 		$data['column_left'] = $this->load->controller('common/column_left');
 		$data['footer'] = $this->load->controller('common/footer');

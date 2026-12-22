@@ -2,8 +2,8 @@
   "name": "OCN: Menu Builder",
   "description": "Конструктор меню для OpenCart 4.1: меню магазина из категорий, ссылок, товаров и баннеров с условиями показа, кнопка каталога, группы категорий в меню и меню на макетах. Работает со штатной темой и с AI Simple, без jQuery.",
   "code": "ocn_menu_builder",
-  "version": "1.0.1-beta.1",
-  "ocn_schema": {"format": 1, "from": ["1.0.0"], "tables": []},
+  "version": "1.0.1-beta.2",
+  "ocn_schema": {"format": 1, "from": ["1.0.0", "1.0.1-beta.1"], "tables": []},
   "author": "OCN",
   "link": "https://github.com/ruOpenCart/ocn-menu-builder",
   "compatibility": {
@@ -12,6 +12,10 @@
     "php_min": "8.1"
   },
   "ocn": {
+    "notice": {
+      "ru-ru": "Удаление пунктов меню может закрыть доступ к разделам через навигацию.",
+      "en-gb": "Removing menu items can make sections unreachable from navigation."
+    },
     "release": {
       "repository": "ruOpenCart/ocn-menu-builder",
       "asset": "ocn_menu_builder.ocmod.zip"

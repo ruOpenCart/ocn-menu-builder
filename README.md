@@ -1,5 +1,13 @@
 # OCN: Конструктор меню для OpenCart 4.1
 
+> **Вы используете это ПО на свой страх и риск. Автор не несёт никакой ответственности**
+>
+> Удаление пунктов меню может закрыть доступ к разделам через навигацию. Сначала проверьте действие на тестовом магазине. Применяйте изменения в действующем магазине, только если понимаете последствия. Перед опасной операцией сделайте независимую резервную копию файлов и базы данных.
+>
+> **You use this software at your own risk. The author accepts no liability whatsoever.**
+>
+> Removing menu items can make sections unreachable from navigation. Test the action on a test store first. Proceed on a live store only if you understand the consequences. Make an independent backup of the files and database before any destructive action.
+
 [Версия 1.0.0](CHANGELOG.md) · OpenCart 4.1.0.4 · PHP от 8.1 · `ocn_menu_builder.ocmod.zip`
 
 Меню магазина, которое собирается в админке: категории, группы, ссылки, товары и подборки, баннеры. Пункты можно показывать только на нужных страницах, для компьютера или телефона, у выбранной категории или бренда. Дерево выводится как меню в шапке, как кнопка «Каталог» и как блок на любой позиции макета. Витрина без jQuery.
